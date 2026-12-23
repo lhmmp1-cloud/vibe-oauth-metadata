@@ -1,16 +1,17 @@
 {
-    "client_id":  "https://lhmmp1-cloud.github.io/vibe-oauth-metadata/undermind.json",
-    "client_name":  "Vibe local for Undermind",
-    "redirect_uris":  [
-                          "http://127.0.0.1:47823/callback"
-                      ],
-    "grant_types":  [
-                        "authorization_code",
-                        "refresh_token"
-                    ],
-    "response_types":  [
-                           "code"
-                       ],
-    "token_endpoint_auth_method":  "none",
-    "scope":  "mcp"
+  "client_id": "https://lhmmp1-cloud.github.io/vibe-oauth-metadata/undermind.json",
+  "client_name": "Vibe local for Undermind",
+  "redirect_uris": [
+    "http://127.0.0.1:47823/callback",
+    "http://127.0.0.1:47823/oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "mcp"
 }
